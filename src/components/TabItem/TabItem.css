@@ -1,0 +1,44 @@
+.tab-item-container{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+}
+
+.tab-item{
+    font-size:18px;
+    gap:12px;
+    font-family:"calibri";
+
+
+}
+
+@media screen and (min-width: 992px) {
+    .tab-item-container {
+        padding-right: 24px;
+    }
+}
+
+
+.tab-btn {
+    font-family: 'Roboto';
+    color: #9aa5b1;
+    font-weight: 500;
+    font-size: 16px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+@media screen and (min-width: 992px) {
+    .tab-btn {
+        font-size: 24px;
+    }
+}
+
+
+.active-tab-btn {
+    border-bottom: 2px solid red;
+    color: #3e4c59;
+}

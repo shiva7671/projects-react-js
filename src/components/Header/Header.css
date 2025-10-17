@@ -1,0 +1,54 @@
+.topmost-container{
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+    align-items:center;
+}
+
+.icon-button{
+    width:50px;
+    height:35px;
+    border:none;
+    border-radius:8px;
+    background-color:hwb(240 76% 11%);
+    box-sizing:border-box;
+}
+
+.icon{
+    font-weight:solid bold;
+    font-size:15px;
+    color:blue;
+}
+
+.social-image{
+    height:35px;
+    width:35px;
+    padding:10px;
+    border:none;
+}
+
+.heading{
+    font-size:36px;
+    font-family:"calibri";
+    font-weight:bold;
+    text-align:center;
+    padding:20px;
+}
+
+.info{
+    font-size:18px;
+    font-family:"calibri";;
+    text-align:center;
+    margin:10px
+}
+
+.developer-container{
+    display:flex;
+    justify-content:center;
+    gap:16px;
+    margin:20px;
+    font-size:20px;
+    font-family:"calibri";
+
+}
+
